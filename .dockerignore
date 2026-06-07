@@ -1,0 +1,5 @@
+**/.playwright/
+**/bin/
+**/obj/
+.git/
+.vs/
